@@ -6,3 +6,4 @@ with brief desciption of purpose, discuss any data structures/algorithms used th
 
 # Scrum Board: 
 show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
+![](https://github.com/Sterling1111/CS_401_Project_2/blob/master/ScrumBoard.png)
