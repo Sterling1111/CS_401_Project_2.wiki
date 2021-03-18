@@ -1,11 +1,11 @@
 screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 
 # Work Instance 1: 
-![](https://imgur.com/9tCFSY1)
+![](https://i.imgur.com/9tCFSY1.png)
 
 # Work Instance 2:
-![](https://imgur.com/QVVnWwZ)
-![](https://imgur.com/bB5PczN)
+![](https://i.imgur.com/QVVnWwZ.png)
+![](https://i.imgur.com/bB5PczN.png)
 
 # Work Intsance 3: 
 ![](https://imgur.com/iJ0d6df)
