@@ -1,5 +1,5 @@
 # Interface Design: 
-Show the mockups you created BEFORE you coded anything AND show the actual Interface in a screenshot. If there are any differences discuss why this is the case below the images
+
 ### Mockup Interface
 ![](https://user-images.githubusercontent.com/78618650/111536782-ed524c00-8727-11eb-8238-27c2f94e642a.png)
 ### Actual Interface
